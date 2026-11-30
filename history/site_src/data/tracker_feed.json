@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "streams": {
   "herculaneum": [
    {
-    "title": "Artificial Intelligence, Synchrotron Imaging, and the Virtual Unwrapping of the Herculaneum Papyri",
-    "date": "2026-10-16",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.23423772"
+    "title": "State of Play: The Herculaneum Papyri",
+    "date": "2026-11-25",
+    "venue": "The American Journal of Philology",
+    "url": "https://doi.org/10.1353/ajp.2026.a1008595"
    },
    {
     "title": "Ink detection from surface topography of the Herculaneum papyri",
@@ -21,27 +21,14 @@
     "url": "https://doi.org/10.1016/j.daach.2026.e00516"
    }
   ],
-  "keeladi": [
-   {
-    "title": "Archaeometric characterisation of Sangam-period pottery from Keeladi, Tamil Nadu, India using XRF and CHNS analysis",
-    "date": "2026-10-28",
-    "venue": "Radiation Physics and Chemistry",
-    "url": "https://doi.org/10.1016/j.radphyschem.2026.114591"
-   },
-   {
-    "title": "A Sustainable Tourism Model for Keeladi and the Sangam Landscape",
-    "date": "2026-02-12",
-    "venue": "Shanlax International Journal of Management",
-    "url": "https://doi.org/10.34293/management.v13is1-i2-feb.10400"
-   },
-   {
-    "title": "Ancient potteries of Keeladi: A multidisciplinary analysis using Fourier transform infrared spectroscopy, X‐ray powder diffraction and X‐ray fluorescence spectroscopy",
-    "date": "2025-03-12",
-    "venue": "Archaeometry",
-    "url": "https://doi.org/10.1111/arcm.13070"
-   }
-  ],
+  "keeladi": [],
   "indus": [
+   {
+    "title": "THE RELATIONSHIP BETWEEN THE INDUS CIVILISATION SCRIPT AND INDIAN SCRIPTS: A HISTORICAL AND EPIGRAPHIC INQUIRY",
+    "date": "2026-11-24",
+    "venue": "International Journal of Cultural Inheritance & Social Sciences",
+    "url": "https://openalex.org/W7240129200"
+   },
    {
     "title": "Deciphering the Indus Script: Rebus Metaphors of Bronze Age Metallurgy and Maritime Cargo Manifests",
     "date": "2026-11-11",
@@ -49,36 +36,30 @@
     "url": "https://openalex.org/W7226044687"
    },
    {
-    "title": "The Paperwork of Meluhha: What the Indus Script Was For — A State of the Evidence",
-    "date": "2026-11-01",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.24018945"
-   },
-   {
-    "title": "Counting, measuring and marking: the Indus script on pottery, unit tablets and stamps",
-    "date": "2026-10-31",
-    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-    "url": "https://doi.org/10.5281/zenodo.23845820"
+    "title": "An Alternative Approach to Understanding the Indus Valley Script",
+    "date": "2026-11-09",
+    "venue": "Knowledge Commons Works (Michigan State University)",
+    "url": "https://doi.org/10.17613/qp7cd-bkv79"
    }
   ],
   "adna": [
    {
-    "title": "Digging deeper: Plant sedimentary ancient DNA in archaeobotanical studies",
-    "date": "2026-11-18",
-    "venue": "Archeologické rozhledy",
-    "url": "https://doi.org/10.35686/ar.2026.332"
+    "title": "ECHO Workshop: Ancient DNA and Phenotypes (Tartu, 2026) – Workshop Materials",
+    "date": "2026-11-28",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24630382"
    },
    {
-    "title": "A preliminary ancient DNA study of fragmented faunal remains from the Shandun Site, Anji, Zhejiang Province",
-    "date": "2026-11-04",
-    "venue": "Asian Archaeology",
-    "url": "https://doi.org/10.1007/s41826-026-00127-4"
+    "title": "Technical Note: Pre-Registered Gate-0 Power Bound and Ancestry-Noise Sign-Flip Audit for Within-Sibship Weighted Polygenic Score Regressions in Simulated European Holocene Ancient DNA",
+    "date": "2026-11-27",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24529249"
    },
    {
-    "title": "Ancient DNA charts spread of Celtic and Germanic languages",
-    "date": "2026-11-04",
-    "venue": "Nature",
-    "url": "https://doi.org/10.1038/d41586-026-03582-2"
+    "title": "Ancient DNA reveals selective use of woody lineages in archaeological fish traps and wattle structures",
+    "date": "2026-11-25",
+    "venue": "Journal of Archaeological Science",
+    "url": "https://doi.org/10.1016/j.jas.2026.106739"
    }
   ],
   "battlefield": [
@@ -89,16 +70,16 @@
     "url": "https://doi.org/10.5281/zenodo.23555845"
    },
    {
-    "title": "A theoretical and epistemological approach to battlefield archaeology",
-    "date": "2026-01-01",
-    "venue": "Forensic Research & Criminology International Journal",
-    "url": "https://doi.org/10.15406/frcij.2026.14.00481"
+    "title": "Beyond Monumentality: An Integrated Framework of UAV- Borne Remote Sensing, Soil Bio-Geochemistry, and Neurosymbolic AI for Landscape Archaeology and Battlefield Prospection",
+    "date": "2026-10-19",
+    "venue": "",
+    "url": "https://doi.org/10.13140/rg.2.2.23912.43525"
    },
    {
-    "title": "Gua Jepang di Perbukitan Pengklik: Studi Battlefield Archaeology tentang Reverse Slope Defence",
-    "date": "2025-12-10",
-    "venue": "JANUS",
-    "url": "https://doi.org/10.22146/janus.24134"
+    "title": "Echos of conflict: archaeological analysis and 3D reconstruction of the batteries at the battlefield of Vuelta de Obligado (1845, Buenos Aires, Argentina)",
+    "date": "2026-07-14",
+    "venue": "Journal of Conflict Archaeology",
+    "url": "https://doi.org/10.1080/15740773.2026.2701836"
    }
   ],
   "castles": []
